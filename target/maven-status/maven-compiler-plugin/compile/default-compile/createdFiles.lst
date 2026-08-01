@@ -1,0 +1,9 @@
+scoreme\Instance.class
+scoreme\InstanceLoader$InstanceJson.class
+scoreme\AssignmentResult.class
+scoreme\Main.class
+scoreme\Scheduler.class
+scoreme\Main$UnimplementedScheduler.class
+scoreme\OutputWriter.class
+scoreme\Task.class
+scoreme\InstanceLoader.class
